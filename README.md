@@ -35,6 +35,15 @@ I contribute focused fixes with regression coverage to open-source projects, pri
 - **Merged:** [akaunting/akaunting#3473](https://github.com/akaunting/akaunting/pull/3473) — preserve the configured document color when the per-record value is null.
 - **In review:** [mautic/mautic#18734](https://github.com/mautic/mautic/pull/18734), [cloudflare/mcp#568](https://github.com/cloudflare/mcp/pull/568), [mozilla-ai/otari#4213](https://github.com/mozilla-ai/otari/pull/4213), [free-claude-code#2741](https://github.com/Alishahryar1/free-claude-code/pull/2741).
 
+### Writing
+
+I write practical engineering guides on backend systems, security, and cloud architecture.
+
+- [Optimizing PostgreSQL queries for better performance](https://samuelmuthui.top/blog/how-to-optimize-postgresql-queries-for-better-performance)
+- [Authentication and authorization best practices for web apps](https://samuelmuthui.top/blog/authentication-and-authorization-best-practices-for-web-apps)
+- [Building resilient apps with AWS Lambda and serverless architecture](https://samuelmuthui.top/blog/building-resilient-apps-with-aws-lambda-and-serverless-architecture)
+- [Working with Supabase for backend development](https://samuelmuthui.top/blog/working-with-supabase-for-backend-development-a-practical-guide)
+
 ### Toolbox
 
 `PHP` · `TypeScript` · `Python` · `Solidity` · `JavaScript` · `SQL`<br />
