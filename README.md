@@ -23,8 +23,8 @@ I'm a software engineer based in Kenya, building production software for real-wo
 | Project | Overview | Stack |
 | --- | --- | --- |
 | **[AgentPass](https://github.com/Engsam1990/agentpass)** · [Live](https://agentpass-9t35.zai-ai.site) | On-chain Agent ID passport and access registry for BNB Chain. Verifies Agent ID ownership in-contract and anchors reputation, premium access, and activity receipts on-chain. | Solidity · TypeScript · viem |
+| **[Portfolio](https://github.com/Engsam1990/portfolio)** · [Live](https://samuelmuthui.top) | Full-stack portfolio, case-study library, technical blog, and MCP content platform backed by Supabase Edge Functions. | React · TypeScript · Supabase · Deno |
 | **[Bet Forge](https://github.com/Engsam1990/bet-forge-starter)** | Sports-betting dashboard starter with multi-market slips, parlay calculations, live state, and admin settlement views. | React · TypeScript · Supabase |
-| **[Portfolio](https://samuelmuthui.top)** | Personal site, case studies, and writing platform. | React · TypeScript · Supabase |
 
 I also design and maintain private production platforms across real estate, logistics, accounting, retail POS, education, and field operations.
 
@@ -38,7 +38,7 @@ I contribute focused fixes with regression coverage to open-source projects, pri
 ### Toolbox
 
 `PHP` · `TypeScript` · `Python` · `Solidity` · `JavaScript` · `SQL`<br />
-`React` · `Node.js` · `Vite` · `Tailwind CSS` · `Supabase` · `viem`<br />
+`React` · `Node.js` · `Vite` · `Tailwind CSS` · `Supabase` · `Deno` · `viem`<br />
 `MySQL` · `PostgreSQL` · `Docker` · `AWS` · `GitHub Actions`
 
 ---
